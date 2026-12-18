@@ -187,6 +187,7 @@ select.kc-form__input { appearance: auto; }
 .kc-info__details > div { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--kc-line); }
 .kc-info__details dt { font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--kc-muted); }
 .kc-info__details dd { margin: 0; text-align: right; color: var(--kc-ink); }
+.kc-info__price-link { color: inherit; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .kc-info__actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: var(--kc-justify); }
 @media (max-width: 767px) {
 	.kc-info { flex-direction: column; gap: 24px; }
