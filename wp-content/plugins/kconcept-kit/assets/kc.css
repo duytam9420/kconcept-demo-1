@@ -217,3 +217,36 @@ select.kc-form__input { appearance: auto; }
 @media (max-width: 767px) {
 	body:has(.kc-mobile-bar) { padding-bottom: 64px; }
 }
+
+/* ---------- price table, full layout: package cards in the morriconcept.vn style (bố 2026-12-19) ----------
+ * Defaults only — every part has its own Style section in the widget. */
+.kc-price--full .kc-price__tier { position: relative; gap: 0; border-radius: 14px; padding: 32px 22px 24px; }
+.kc-price--full .kc-price__tier.is-featured { border: 1.5px solid #B9A27F; box-shadow: 0 10px 30px rgba(122, 106, 85, .12); }
+.kc-price--full .kc-price__badge {
+	position: absolute; top: 0; left: 50%; transform: translate(-50%, -50%); white-space: nowrap;
+	padding: 5px 12px; border-radius: 6px; background: var(--kc-ink); color: var(--kc-cream);
+	font-size: 11px; letter-spacing: .1em; text-transform: uppercase;
+}
+.kc-price--full .kc-price__tier-name { text-align: center; }
+.kc-price--full .kc-price__amount {
+	align-self: center; margin: 16px 0 6px; padding: 10px 22px; border-radius: 10px;
+	background: linear-gradient(180deg, #F1E6D3, #DCCAAB);
+	box-shadow: inset 0 1px 0 rgba(255, 255, 255, .6), 0 2px 8px rgba(122, 106, 85, .18);
+}
+.kc-price--full .kc-price__who { text-align: center; margin-bottom: 16px; }
+.kc-price--full .kc-price__list--in { border-top: 1px solid var(--kc-line); }
+.kc-price--full .kc-price__list { margin: 0; }
+.kc-price--full .kc-price__list li { padding: 11px 0 11px 22px; border-bottom: 1px solid var(--kc-line); }
+.kc-price--full .kc-price__list li::before { top: 11px; }
+.kc-price--full .kc-price__list--in li.is-key {
+	margin: 6px -10px; padding: 11px 12px 11px 32px; border-bottom: 0; border-radius: 8px; background: #EFE3CF; font-weight: 600;
+}
+.kc-price--full .kc-price__list--in li.is-key::before { left: 12px; }
+.kc-price--full .kc-price__list-title { margin-top: 16px; }
+.kc-price--full .kc-price__list--out li { padding: 2px 0 2px 14px; border-bottom: 0; font-size: 12.5px; color: var(--kc-muted); }
+.kc-price--full .kc-price__list--out li::before { top: 2px; }
+.kc-price--full .kc-price__actions { flex-direction: column; align-items: center; gap: 10px; padding-top: 22px; }
+.kc-price--full .kc-price__button { border-radius: 999px; }
+.kc-price__link2 { color: var(--kc-muted); font-size: 13px; text-decoration: underline; text-underline-offset: 3px; }
+.kc-price__link2:hover, .kc-price__link2:focus-visible { color: var(--kc-ink); }
+@media (max-width: 767px) { .kc-price--full .kc-price__tier { padding: 28px 20px 22px; } }
